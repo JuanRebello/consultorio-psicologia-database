@@ -1,0 +1,15 @@
+CREATE TABLE especialidades (
+
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+
+    nome VARCHAR(100) NOT NULL UNIQUE,
+
+    descricao TEXT,
+
+    ativo BOOLEAN NOT NULL DEFAULT TRUE,
+
+    criado_em TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    atualizado_em TIMESTAMP
+
+);
